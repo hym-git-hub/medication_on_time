@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+miniprogram/node_modules/
+
+# Private config
+project.private.config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
